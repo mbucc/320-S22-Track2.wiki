@@ -1,10 +1,20 @@
 Project Manager- Sakshi Gera
+Github-
 
 Project Leader- Alex Goldberg 
-Secretary- Meet Agrawal
-Customer Liaison- Paul Russell
-Integration Liaison- Phill Nettekoven
-Aditya Thekedath
-Calvin DeMallie
+Github- 
 
-GitHub-
+Secretary- Meet Agrawal
+Github- meetagrawal
+
+Customer Liaison- Paul Russell
+Github-
+
+Integration Liaison- Phill Nettekoven
+Github-
+
+Aditya Thekedath
+Github-
+
+Calvin DeMallie
+Github-
