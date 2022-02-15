@@ -1,12 +1,18 @@
-<h1 align="center"><img src="https://i.ibb.co/0GQnh4P/logo.png" width="80"/><br/>Indigo</h1>
+<p align="center">
+<br/><br/>
+<img src="https://imagedelivery.net/Dr98IMl5gQ9tPkFM5JRcng/3f122976-1740-4118-e824-001f99f55c00/public" width="320"/>
+<br/><br/>
+</p>
+
+<h1 align="center">Team Members</h1>
 
 
 
 **Lingxi Li** - `Team Leader` - https://github.com/lilingxi01
 
-**Shoji Rinaldi** - `Secretary`
+**Shoji Rinaldi** - `Secretary` - https://github.com/srinaldi-umass
 
-**Peter Tran** - `Customer Liaison`
+**Peter Tran** - `Customer Liaison` - https://github.com/nekomi2
 
 **Aishwarya Rajapur** - `Integration Liaison`
 
