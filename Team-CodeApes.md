@@ -5,7 +5,7 @@ Project Leader- Alex Goldberg
 Github- 
 
 Secretary- Meet Agrawal
-Github- meetagrawal
+Github@meetagrawal
 
 Customer Liaison- Paul Russell
 Github-
