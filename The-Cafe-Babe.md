@@ -8,9 +8,9 @@ James Nguyen, - Customer Liaison
 
 Michael Capone, `michaelcapone21` - Secretary 
 
-Andrew Mead,
+Andrew Mead,`Andrewmead10 `
 
-Yash Nagle,
+Yash Nagle,`yashnagle `
 
 
 Gabrielle Albrecht, `kimikohi` - Project Manager
