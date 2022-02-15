@@ -6,7 +6,7 @@ Bryan McCaffery, `bmac400` - Integration Liaison
 
 James Nguyen, - Customer Liaison
 
-Michael Capone, `michaelcapone21` -Secretary 
+Michael Capone, `michaelcapone21` - Secretary 
 
 Andrew Mead,
 
