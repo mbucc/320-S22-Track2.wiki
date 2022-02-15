@@ -14,7 +14,7 @@
 
 **Peter Tran** - `Customer Liaison` - https://github.com/nekomi2
 
-**Aishwarya Rajapur** - `Integration Liaison`
+**Aishwarya Rajapur** - `Integration Liaison` - https://github.com/aishwaryar12309
 
 **Yan Chen** - `TBD`
 
