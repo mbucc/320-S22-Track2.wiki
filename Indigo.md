@@ -8,6 +8,8 @@
 
 
 
+**Hannan Rhodes** - `Project Manager` - https://github.com/HannanSolo
+
 **Lingxi Li** - `Team Leader` - https://github.com/lilingxi01
 
 **Shoji Rinaldi** - `Secretary` - https://github.com/srinaldi-umass
