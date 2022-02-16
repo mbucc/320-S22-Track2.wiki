@@ -16,6 +16,6 @@
 
 **Aishwarya Rajapur** - `Integration Liaison` - https://github.com/aishwaryar12309
 
-**Yan Chen** - `TBD`
+**Yan Chen** - `TBD` - https://github.com/limbo-yan
 
 **Erfan Fathalizadeh** - `TBD` - https://github.com/efathalizade
