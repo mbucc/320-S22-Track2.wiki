@@ -1,3 +1,4 @@
+GC (GuangchenW): Project Manager<br/>
 Emmie Ohnuki (emaohn): Team Leader<br/>
 Michael Crummet (mcrummetumass): Secretary<br/>
 Maya Geer (mgeer1): Customer Liaison<br/>
