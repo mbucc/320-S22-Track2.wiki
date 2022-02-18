@@ -11,8 +11,8 @@ Github- {{{@meetagrawal}}}
 Customer Liaison- **Paul Russell**
 Github- {{{@newviewgames}}}
 
-Integration Liaison- **Phill Nettekoven**
-Github- {{{@phill-nettekoven}}}
+Integration Liaison- **Phil Nettekoven**
+Github- {{{@Phil-nettekoven}}}
 
 **Aditya Thekedath**
 Github-
