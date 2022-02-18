@@ -8,3 +8,4 @@ Gabriel De Araujo - no role yet
 Sachetan Sengupta - Integration Liaison
 
 GitHub IDs: 
+Eric Lehmann - ericlehmann17
