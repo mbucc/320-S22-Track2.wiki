@@ -9,7 +9,7 @@ Mano Dakshin - Secretary
 
 Andrew James - Customer Liaison
 
-Gabriel De Araujo - no role yet
+Gabriel De Araujo - no role
 
 Sachetan Sengupta - Integration Liaison
 
@@ -18,3 +18,5 @@ Sachetan Sengupta - Integration Liaison
 Eric Lehmann - ericlehmann17
 
 Sachetan Sengupta - sachetans
+
+Aayush Bhagat - Aayush-Bhagat
