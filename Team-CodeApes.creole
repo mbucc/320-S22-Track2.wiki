@@ -14,8 +14,9 @@ Github- {{{@newviewgames}}}
 Integration Liaison- **Phil Nettekoven**
 Github- {{{@Phil-Nettekoven}}}
 
+Co-Secretary- **Calvin DeMallie**
+Github- {{{@cdumass}}}
+
 **Aditya Thekedath**
 Github- {{{@AdityaTheke}}}
 
-**Calvin DeMallie**
-Github- {{{@cdumass}}}
