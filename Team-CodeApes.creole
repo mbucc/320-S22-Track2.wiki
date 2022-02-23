@@ -1,22 +1,28 @@
 
 Project Manager-  **Sakshi Gera**
+
 Github- {{{@sakshigera}}}
 
 Project Leader- **Alex Goldberg** 
 Github- {{{@alexbgoldberg777}}}
 
 Secretary- **Meet Agrawal**
+
 Github- {{{@meetagrawal}}}
 
 Customer Liaison- **Paul Russell**
+
 Github- {{{@newviewgames}}}
 
 Integration Liaison- **Phil Nettekoven**
+
 Github- {{{@Phil-Nettekoven}}}
 
 Co-Secretary- **Calvin DeMallie**
+
 Github- {{{@cdumass}}}
 
 **Aditya Thekedath**
+
 Github- {{{@AdityaTheke}}}
 
