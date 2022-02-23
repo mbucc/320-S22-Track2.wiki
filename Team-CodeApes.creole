@@ -15,7 +15,7 @@ Integration Liaison- **Phil Nettekoven**
 Github- {{{@Phil-Nettekoven}}}
 
 **Aditya Thekedath**
-Github-
+Github- {{@AdityaTheke}}}
 
 **Calvin DeMallie**
 Github- {{{@cdumass}}}
