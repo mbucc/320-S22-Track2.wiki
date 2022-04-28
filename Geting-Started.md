@@ -1,0 +1,31 @@
+## Geting Started
+
+### 1. Download the code
+ The first step is to clone the repository
+
+```bash
+git clone https://github.com/david-fisher/320-S22-Track2.git
+```
+
+### 2. Get spring boot to run on your machine
+ In order to get code run, follow steps 
+ 1. In  `320-S22-Track2/backend.server/src/main/resource` open the templates folder
+ 2. In the templates folder there is `applicationTemplate.properties`
+ 4. In this file enter your username and password for the Code apes database
+ 3. Rename this file to `application.properties` 
+ 4. Then move this file from `320-S22-Track2/backend.server/src/main/resource/templates` to `320-S22-Track2/backend.server/src/main/resource`
+ 5. Navigate to `320-S22-Track2/backend.server/src/main/java/com/clog/Clog`
+ 6. Then open the `MainController.java` file 
+ 7. Running this file will get the springboot server running no your local machine
+
+<h2>Use these URL's to ensure yout spring boot it running </h2>
+
+http://localhost:8080/clog/clog/services
+
+http://localhost:8080clog/logEvents?endTime=2022-04-22%2012:55:03.680000&startTime=2021-01-22%2012:45:03.480000&severities=error,warning&businessDomain=CRM&eaiDomain=EAI_DOMAIN_4&application=CRM_application&priority=medium&category=ReportUpdate
+
+If these webpages contain information in the form `[{"global_instance_id":"accounting_server_000006",.....`
+Your spring boot is running correctly
+
+Possible issues:
+If you get a port 8080 is in use change the value of server.port in the application.properties file
