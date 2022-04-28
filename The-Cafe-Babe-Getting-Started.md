@@ -18,7 +18,7 @@ git clone https://github.com/david-fisher/320-S22-Track2.git
  6. Then open the `MainController.java` file 
  7. Running this file will get the springboot server running no your local machine
 
-<h2>Use these URL's to ensure yout spring boot it running </h2>
+<h2>Use these URL's to ensure your spring boot is running </h2>
 
 http://localhost:8080/clog/clog/services
 
