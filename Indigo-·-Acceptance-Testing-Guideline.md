@@ -12,11 +12,25 @@ You can check the usage of moment.js in `business-process/integration/integratio
 
 # Available Functions
 
+## `inputStartDate`
+
+Input things into start date field and hit enter automatically.
+
+```javascript
+inputStartDate('-1d');
+```
+
+## `inputEndDate`
+
+Input things into end date field and hit enter automatically.
+
+```javascript
+inputEndDate('+10m');
+```
+
 ## `interceptTreeAPI`
 
 Please note that all dates passing into the intercept function is `moment`, not simple `Date`.
-
-### Example
 
 ```javascript
 interceptTreeAPI({ // IMPORTANT! Here is a single parameter JSON! Not multiple parameters of a function!
@@ -47,8 +61,6 @@ interceptTreeAPI({
 This function is used to intercept the original grid API in order to populate mock data or check if it is called correctly.
 
 Please note that all dates passing into the intercept function is `moment`, not simple `Date`.
-
-### Example
 
 ```javascript
 interceptGridAPI({ // IMPORTANT! Here is a single parameter JSON! Not multiple parameters of a function!
