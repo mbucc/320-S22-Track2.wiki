@@ -20,6 +20,13 @@ Input things into start date field and hit enter automatically.
 inputStartDate('-1d');
 ```
 
+You can also input the actual date with `moment`.
+
+```javascript
+const theTime = moment();
+inputStartDate(theTime.format('MM/DD/YYYY HH:mm:ss'));
+```
+
 ## `inputEndDate`
 
 Input things into end date field and hit enter automatically.
