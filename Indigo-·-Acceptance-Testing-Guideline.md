@@ -12,6 +12,14 @@ You can check the usage of moment.js in `business-process/integration/integratio
 
 # Available Functions
 
+## `goThroughLogin`
+
+Use this function to go through the login once we visit the page.
+
+```javascript
+goThroughLogin();
+```
+
 ## `inputStartDate`
 
 Input things into start date field and hit enter automatically.
