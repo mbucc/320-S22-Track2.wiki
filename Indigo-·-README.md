@@ -1,4 +1,4 @@
-# README [WIP]
+# README
 
 This is the readme for Indigo, the business process team.
 
